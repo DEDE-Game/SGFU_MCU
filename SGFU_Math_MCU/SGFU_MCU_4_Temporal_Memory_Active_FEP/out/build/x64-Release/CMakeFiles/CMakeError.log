@@ -1,0 +1,54 @@
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP/out/build/x64-Release/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_e7234 && [1/2] Building CXX object CMakeFiles\cmTC_e7234.dir\CMakeCXXCompilerABI.cpp.obj
+[2/2] Linking CXX executable cmTC_e7234.exe
+FAILED: cmTC_e7234.exe 
+cmd.exe /C "cd . && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E vs_link_exe --intdir=CMakeFiles\cmTC_e7234.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\rc.exe --mt=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\mt.exe --manifests  -- C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_e7234.dir\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_e7234.exe /implib:cmTC_e7234.lib /pdb:cmTC_e7234.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+LINK Pass 1: command "C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_e7234.dir\CMakeCXXCompilerABI.cpp.obj /out:cmTC_e7234.exe /implib:cmTC_e7234.lib /pdb:cmTC_e7234.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\cmTC_e7234.dir/intermediate.manifest CMakeFiles\cmTC_e7234.dir/manifest.res" failed (exit code 1201) with the following output:
+LINK : fatal error LNK1201: 写入程序数据库“C:\Response_AGI\CondaV0\SGFU\SGFU_Math_MCU\SGFU_MCU_4_Temporal_Memory_Active_FEP\out\build\x64-Release\CMakeFiles\CMakeTmp\cmTC_e7234.pdb”时出错；请检查是否是磁盘空间不足、路径无效或权限不够
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP/out/build/x64-Release/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_7e4b1 && [1/2] Building CXX object CMakeFiles\cmTC_7e4b1.dir\testCXXCompiler.cxx.obj
+[2/2] Linking CXX executable cmTC_7e4b1.exe
+FAILED: cmTC_7e4b1.exe 
+cmd.exe /C "cd . && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E vs_link_exe --intdir=CMakeFiles\cmTC_7e4b1.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\rc.exe --mt=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\mt.exe --manifests  -- C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_7e4b1.dir\testCXXCompiler.cxx.obj  /out:cmTC_7e4b1.exe /implib:cmTC_7e4b1.lib /pdb:cmTC_7e4b1.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+LINK Pass 1: command "C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_7e4b1.dir\testCXXCompiler.cxx.obj /out:cmTC_7e4b1.exe /implib:cmTC_7e4b1.lib /pdb:cmTC_7e4b1.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\cmTC_7e4b1.dir/intermediate.manifest CMakeFiles\cmTC_7e4b1.dir/manifest.res" failed (exit code 1201) with the following output:
+LINK : fatal error LNK1201: 写入程序数据库“C:\Response_AGI\CondaV0\SGFU\SGFU_Math_MCU\SGFU_MCU_4_Temporal_Memory_Active_FEP\out\build\x64-Release\CMakeFiles\CMakeTmp\cmTC_7e4b1.pdb”时出错；请检查是否是磁盘空间不足、路径无效或权限不够
+ninja: build stopped: subcommand failed.
+
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP/out/build/x64-Release/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_a8318 && [1/2] Building CXX object CMakeFiles\cmTC_a8318.dir\CMakeCXXCompilerABI.cpp.obj
+[2/2] Linking CXX executable cmTC_a8318.exe
+FAILED: cmTC_a8318.exe 
+cmd.exe /C "cd . && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E vs_link_exe --intdir=CMakeFiles\cmTC_a8318.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\rc.exe --mt=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\mt.exe --manifests  -- C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_a8318.dir\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_a8318.exe /implib:cmTC_a8318.lib /pdb:cmTC_a8318.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+LINK Pass 1: command "C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_a8318.dir\CMakeCXXCompilerABI.cpp.obj /out:cmTC_a8318.exe /implib:cmTC_a8318.lib /pdb:cmTC_a8318.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\cmTC_a8318.dir/intermediate.manifest CMakeFiles\cmTC_a8318.dir/manifest.res" failed (exit code 1201) with the following output:
+LINK : fatal error LNK1201: 写入程序数据库“C:\Response_AGI\CondaV0\SGFU\SGFU_Math_MCU\SGFU_MCU_4_Temporal_Memory_Active_FEP\out\build\x64-Release\CMakeFiles\CMakeTmp\cmTC_a8318.pdb”时出错；请检查是否是磁盘空间不足、路径无效或权限不够
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP/out/build/x64-Release/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_eeb83 && [1/2] Building CXX object CMakeFiles\cmTC_eeb83.dir\testCXXCompiler.cxx.obj
+[2/2] Linking CXX executable cmTC_eeb83.exe
+FAILED: cmTC_eeb83.exe 
+cmd.exe /C "cd . && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E vs_link_exe --intdir=CMakeFiles\cmTC_eeb83.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\rc.exe --mt=C:\PROGRA~2\WI3CF2~1\10\bin\100190~1.0\x64\mt.exe --manifests  -- C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_eeb83.dir\testCXXCompiler.cxx.obj  /out:cmTC_eeb83.exe /implib:cmTC_eeb83.lib /pdb:cmTC_eeb83.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+LINK Pass 1: command "C:\PROGRA~1\MIB055~1\2022\COMMUN~1\VC\Tools\MSVC\1430~1.307\bin\Hostx64\x64\link.exe /nologo CMakeFiles\cmTC_eeb83.dir\testCXXCompiler.cxx.obj /out:cmTC_eeb83.exe /implib:cmTC_eeb83.lib /pdb:cmTC_eeb83.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\cmTC_eeb83.dir/intermediate.manifest CMakeFiles\cmTC_eeb83.dir/manifest.res" failed (exit code 1201) with the following output:
+LINK : fatal error LNK1201: 写入程序数据库“C:\Response_AGI\CondaV0\SGFU\SGFU_Math_MCU\SGFU_MCU_4_Temporal_Memory_Active_FEP\out\build\x64-Release\CMakeFiles\CMakeTmp\cmTC_eeb83.pdb”时出错；请检查是否是磁盘空间不足、路径无效或权限不够
+ninja: build stopped: subcommand failed.
+
+
+

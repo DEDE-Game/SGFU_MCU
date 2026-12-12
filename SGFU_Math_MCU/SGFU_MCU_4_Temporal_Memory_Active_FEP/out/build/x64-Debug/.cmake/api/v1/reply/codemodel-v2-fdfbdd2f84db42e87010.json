@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SGFU_MCU_4_Temporal_Memory_Active_FEP",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "sgfu_mcu4_verify::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sgfu_mcu4_verify-Debug-8bc1308e5fb2c54c9f15.json",
+					"name" : "sgfu_mcu4_verify",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP/out/build/x64-Debug",
+		"source" : "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_4_Temporal_Memory_Active_FEP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_2_Orthogonal_DirectSum_Interaction/out/build/x64-Debug/CMakeFiles/sgfu_mcu2_verify.dir/embed.manifest"

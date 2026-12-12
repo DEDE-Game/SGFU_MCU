@@ -1,0 +1,53 @@
+{
+  "num_seeds": 64,
+  "targets": [
+    {
+      "name": "Target_1A_Piecewise_Nonlinear",
+      "yield": 1,
+      "analytical_lin_mse": 0.0354237,
+      "bayes_noise_var": 0.0001,
+      "ols_mse": 0.0356816,
+      "sgfu_pre_split_mse": 0.0353698,
+      "sgfu_test_mse_mean": 0.000168502,
+      "sgfu_test_mse_std": 3.09893e-05,
+      "sgfu_avg_nodes": 2.28125,
+      "sgfu_zero_split_rate": 0,
+      "mlp_test_mse_mean": 0.000343647,
+      "naive_avg_nodes": 2.10938,
+      "naive_zero_split_rate": 0,
+      "rand_split_mse_mean": 0.000237421
+    },
+    {
+      "name": "Target_1B_HighNoise_Linear_Control",
+      "yield": 1,
+      "analytical_lin_mse": 0.25,
+      "bayes_noise_var": 0.25,
+      "ols_mse": 0.249794,
+      "sgfu_pre_split_mse": 0.252161,
+      "sgfu_test_mse_mean": 0.249794,
+      "sgfu_test_mse_std": 0.00705667,
+      "sgfu_avg_nodes": 1,
+      "sgfu_zero_split_rate": 1,
+      "mlp_test_mse_mean": 0.251019,
+      "naive_avg_nodes": 5,
+      "naive_zero_split_rate": 0,
+      "rand_split_mse_mean": 0.251753
+    },
+    {
+      "name": "Target_1C_2D_XOR_Saddle",
+      "yield": 0.984375,
+      "analytical_lin_mse": 1.0001,
+      "bayes_noise_var": 0.0001,
+      "ols_mse": 1.00398,
+      "sgfu_pre_split_mse": 1.00344,
+      "sgfu_test_mse_mean": 0.0141533,
+      "sgfu_test_mse_std": 0.0076125,
+      "sgfu_avg_nodes": 5.39062,
+      "sgfu_zero_split_rate": 0,
+      "mlp_test_mse_mean": 0.0390195,
+      "naive_avg_nodes": 5,
+      "naive_zero_split_rate": 0,
+      "rand_split_mse_mean": 0.0586879
+    }
+  ]
+}

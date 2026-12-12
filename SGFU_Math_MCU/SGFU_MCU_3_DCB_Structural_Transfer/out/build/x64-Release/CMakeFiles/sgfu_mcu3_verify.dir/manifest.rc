@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_3_DCB_Structural_Transfer/out/build/x64-Release/CMakeFiles/sgfu_mcu3_verify.dir/embed.manifest"

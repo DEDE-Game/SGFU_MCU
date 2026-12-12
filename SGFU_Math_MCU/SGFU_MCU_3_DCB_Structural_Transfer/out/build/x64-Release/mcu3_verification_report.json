@@ -1,0 +1,25 @@
+{
+  "num_seeds": 64,
+  "phase1_linear": {
+    "yield": 1,
+    "anchor_err_A": 6.54444e-06,
+    "smooth_ratio_A": 0.264769,
+    "speedup_AB": 5.37074,
+    "naive_8d_steps": 500,
+    "forgetting_A": 5.68717e-09,
+    "log_dist_corr": 0.999909,
+    "single_collapse_mse": 0.00166101,
+    "multi_bifurcated_mse": 3.8926e-12
+  },
+  "phase2_nonlinear_3d": {
+    "scratch_steps": 114.766,
+    "scratch_mse": 5.52737e-05,
+    "param_avg_steps": 519.688,
+    "param_avg_mse": 0.00210513,
+    "param_avg_forget": 0.008769,
+    "func_distill_steps": 17.6719,
+    "func_distill_mse": 4.07604e-06,
+    "func_distill_forget": 0.00444141,
+    "func_beats_param_rate": 0.96875
+  }
+}

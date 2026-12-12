@@ -1,0 +1,23 @@
+{
+  "num_seeds": 64,
+  "target_4a": {
+    "yield": 0.9375,
+    "nomem_mse": 1.01104,
+    "fixed_slow_mse": 0.986949,
+    "gated_mse": 0.0666544,
+    "extrap_mse": 0.073948,
+    "lesion_lock_lambda_mse": 10.405,
+    "lesion_mask_cue_mse": 1.23269
+  },
+  "target_4b": {
+    "yield": 0.203125,
+    "real_eps_nodream": 336.25,
+    "real_eps_truedyna": 113.125,
+    "sample_saving_ratio": 0.663569,
+    "nodream_bound_acc": 0.933398,
+    "truedyna_bound_acc": 0.971719,
+    "truedyna_return_gap": 0.0043147,
+    "nodream_return_gap": 0.0124599,
+    "corruptdyna_return_gap": 0.456844
+  }
+}

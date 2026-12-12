@@ -1,0 +1,34 @@
+{
+  "num_seeds": 64,
+  "algebraic_checks": {
+    "max_isometry_err": 1.42109e-14,
+    "max_reconstruction_err": 2.80867e-15,
+    "max_cross_leakage": 3.71199e-13
+  },
+  "target_2a": {
+    "yield_joint": 0.375,
+    "yield_2stage": 0.5,
+    "analytical_r0_floor": 0.111111,
+    "r0_full_mse": 0.112004,
+    "r1_full_mse": 3.94822e-31,
+    "ds_joint_ood_mse": 0.00440078,
+    "ds_2stage_ood_mse": 6.77102e-06,
+    "mlp_ood_mse": 0.503814
+  },
+  "target_2b": {
+    "yield": 0.921875,
+    "ds_params": 178,
+    "mlp_params": 229,
+    "ds_train_mse": 9.06952e-05,
+    "ds_ood_mse": 0.000215449,
+    "mlp_train_mse": 0.000473073,
+    "mlp_ood_mse": 0.445803
+  },
+  "target_2c_boundary": {
+    "ds_linear_r1_mse": 0.0978845,
+    "ds_linear_r2_mse": 0.0978921,
+    "ds_sgfu_crossbridge_mse": 0.000212711,
+    "yield_nlcross": 1,
+    "mlp_mse": 0.0055327
+  }
+}

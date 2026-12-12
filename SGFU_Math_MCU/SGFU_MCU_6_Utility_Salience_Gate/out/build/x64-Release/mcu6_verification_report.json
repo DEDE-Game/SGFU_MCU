@@ -1,0 +1,16 @@
+{
+  "num_seeds": 64,
+  "target_6a": {
+    "yield": 1,
+    "utility_loss": 0.000177272,
+    "zero_tv_growth_rate": 1,
+    "naive_zero_tv_rate": 0,
+    "gated_params": 13.6562,
+    "naive_params": 31.7031
+  },
+  "target_6b": {
+    "yield": 1,
+    "p2_loss_adaptive": 0.000224407,
+    "p2_loss_frozen_mask": 0.392557
+  }
+}

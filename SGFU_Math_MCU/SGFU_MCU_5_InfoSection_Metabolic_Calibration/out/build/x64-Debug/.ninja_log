@@ -1,0 +1,13 @@
+# ninja log v5
+1	2492	8186346219909145	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+2500	3354	8186346228122638	sgfu_mcu5.exe	224570aa079a3acc
+4	3453	8186350535519675	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+3454	5051	8186350549719386	sgfu_mcu5.exe	224570aa079a3acc
+1	2555	8186367203270376	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+2556	3508	8186367211864790	sgfu_mcu5.exe	224570aa079a3acc
+1	3099	8186765694595532	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+3100	3870	8186765700992536	sgfu_mcu5.exe	224570aa079a3acc
+1	4019	8186768198554099	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+4020	5650	8186768210952883	sgfu_mcu5.exe	224570aa079a3acc
+3	60072	8186772669951023	CMakeFiles/sgfu_mcu5.dir/src/main.cpp.obj	4fbb3dafca93c5ca
+60247	112125	8186773083294039	sgfu_mcu5.exe	224570aa079a3acc

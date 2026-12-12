@@ -1,0 +1,18 @@
+{
+  "num_seeds": 64,
+  "target_7a": {
+    "yield": 1,
+    "subsumption_rate": 1,
+    "mse_sub1": 0.000359173,
+    "mse_mother": 0.000202804,
+    "mse_sub2": 0.000144087,
+    "params_concordance": 55,
+    "params_flat_bifurc": 57
+  },
+  "target_7b": {
+    "yield": 1,
+    "mse_pos": 0.000148664,
+    "mse_neg": 0.000188806,
+    "mse_forced_merge_collapse": 7.80701
+  }
+}

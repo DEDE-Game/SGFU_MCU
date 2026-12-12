@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SGFU_MCU_3_DCB_Structural_Transfer",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "sgfu_mcu3_verify::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sgfu_mcu3_verify-Debug-81649fdb6d53ba978459.json",
+					"name" : "sgfu_mcu3_verify",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_3_DCB_Structural_Transfer/out/build/x64-Debug",
+		"source" : "C:/Response_AGI/CondaV0/SGFU/SGFU_Math_MCU/SGFU_MCU_3_DCB_Structural_Transfer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
